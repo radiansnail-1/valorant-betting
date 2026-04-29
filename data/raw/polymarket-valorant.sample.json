@@ -1,0 +1,38 @@
+[
+  {
+    "marketUrl": "https://polymarket.com/event/cloud9-vs-leviatan-vct-americas",
+    "closeTimeIso": "2026-04-13T06:55:00Z",
+    "eventName": "VCT Americas",
+    "format": "bo3",
+    "liquidityUsd": 24850,
+    "teamA": "Cloud9",
+    "teamB": "LEVIATAN",
+    "priceTeamA": 0.41,
+    "priceTeamB": 0.62,
+    "resolutionText": "Resolves to the official winner of the series."
+  },
+  {
+    "marketUrl": "https://polymarket.com/event/furia-vs-nrg-vct-americas",
+    "closeTimeIso": "2026-04-13T09:55:00Z",
+    "eventName": "VCT Americas",
+    "format": "bo3",
+    "liquidityUsd": 16420,
+    "teamA": "FURIA",
+    "teamB": "NRG",
+    "priceTeamA": 0.35,
+    "priceTeamB": 0.68,
+    "resolutionText": "Resolves to the official winner of the series."
+  },
+  {
+    "marketUrl": "https://polymarket.com/event/caldya-vs-nuxeria-vcl-france",
+    "closeTimeIso": "2026-04-13T00:55:00Z",
+    "eventName": "VCL France",
+    "format": "bo3",
+    "liquidityUsd": 453.95,
+    "teamA": "Caldya Esport",
+    "teamB": "Nuxeria Esport",
+    "priceTeamA": 0.52,
+    "priceTeamB": 0.5,
+    "resolutionText": "Resolves to the official winner of the series."
+  }
+]

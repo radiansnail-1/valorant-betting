@@ -1,0 +1,20 @@
+{
+  "name": "valorant-betting",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "bun build src/cli/index.ts --outdir dist --target bun",
+    "test": "bun test",
+    "history": "bun run src/cli/index.ts history",
+    "markets": "bun run src/cli/index.ts markets",
+    "report": "bun run src/cli/index.ts report",
+    "settle": "bun run src/cli/index.ts settle",
+    "daily": "bun run src/cli/index.ts daily"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.13",
+    "typescript": "^6.0.3"
+  }
+}

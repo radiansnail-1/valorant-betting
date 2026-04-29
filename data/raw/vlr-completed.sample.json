@@ -1,0 +1,58 @@
+[
+  {
+    "sourceUrl": "https://www.vlr.gg/500001/cloud9-vs-nrg",
+    "eventName": "VCT 2026: Americas Stage 1",
+    "eventTier": "VCT",
+    "stage": "Group Stage - Week 1",
+    "scheduledStartIso": "2026-04-06T07:00:00Z",
+    "teamA": "Cloud9",
+    "teamB": "NRG",
+    "format": "bo3",
+    "status": "completed",
+    "scoreA": 2,
+    "scoreB": 1,
+    "rosterContinuity": { "label": "stable" }
+  },
+  {
+    "sourceUrl": "https://www.vlr.gg/500002/leviatan-vs-cloud9",
+    "eventName": "VCT 2026: Americas Stage 1",
+    "eventTier": "VCT",
+    "stage": "Group Stage - Week 1",
+    "scheduledStartIso": "2026-04-08T07:00:00Z",
+    "teamA": "LEVIATAN",
+    "teamB": "Cloud9",
+    "format": "bo3",
+    "status": "completed",
+    "scoreA": 2,
+    "scoreB": 0,
+    "rosterContinuity": { "label": "stable" }
+  },
+  {
+    "sourceUrl": "https://www.vlr.gg/500003/furia-vs-sentinels",
+    "eventName": "VCT 2026: Americas Stage 1",
+    "eventTier": "VCT",
+    "stage": "Group Stage - Week 1",
+    "scheduledStartIso": "2026-04-07T10:00:00Z",
+    "teamA": "FURIA",
+    "teamB": "Sentinels",
+    "format": "bo3",
+    "status": "completed",
+    "scoreA": 0,
+    "scoreB": 2,
+    "rosterContinuity": { "label": "stable" }
+  },
+  {
+    "sourceUrl": "https://www.vlr.gg/500004/nrg-vs-sentinels",
+    "eventName": "VCT 2026: Americas Stage 1",
+    "eventTier": "VCT",
+    "stage": "Group Stage - Week 1",
+    "scheduledStartIso": "2026-04-09T10:00:00Z",
+    "teamA": "NRG",
+    "teamB": "Sentinels",
+    "format": "bo3",
+    "status": "completed",
+    "scoreA": 1,
+    "scoreB": 2,
+    "rosterContinuity": { "label": "stable" }
+  }
+]

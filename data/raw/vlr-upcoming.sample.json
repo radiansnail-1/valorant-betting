@@ -1,0 +1,38 @@
+[
+  {
+    "sourceUrl": "https://www.vlr.gg/500101/cloud9-vs-leviatan",
+    "eventName": "VCT 2026: Americas Stage 1",
+    "eventTier": "VCT",
+    "stage": "Group Stage - Week 1",
+    "scheduledStartIso": "2026-04-13T07:00:00Z",
+    "teamA": "Cloud9",
+    "teamB": "LEVIATAN",
+    "format": "bo3",
+    "status": "scheduled",
+    "rosterContinuity": { "label": "stable" }
+  },
+  {
+    "sourceUrl": "https://www.vlr.gg/500102/furia-vs-nrg",
+    "eventName": "VCT 2026: Americas Stage 1",
+    "eventTier": "VCT",
+    "stage": "Group Stage - Week 1",
+    "scheduledStartIso": "2026-04-13T10:00:00Z",
+    "teamA": "FURIA",
+    "teamB": "NRG",
+    "format": "bo3",
+    "status": "scheduled",
+    "rosterContinuity": { "label": "uncertain", "reason": "recent roster changes not modeled yet" }
+  },
+  {
+    "sourceUrl": "https://www.vlr.gg/500103/caldya-vs-nuxeria",
+    "eventName": "Challengers 2026: France Revolution Stage 2",
+    "eventTier": "VCL",
+    "stage": "Group Stage - Week 2",
+    "scheduledStartIso": "2026-04-13T01:00:00Z",
+    "teamA": "Caldya Esport",
+    "teamB": "Nuxeria Esport",
+    "format": "bo3",
+    "status": "scheduled",
+    "rosterContinuity": { "label": "unknown" }
+  }
+]

@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.*
+!.env.example
+.cleanup-backup/
+*.log
+data/raw/**
+!data/raw/.gitkeep
+!data/raw/*.sample.json
+data/processed/**
+!data/processed/.gitkeep
+tmp/**
+!tmp/.gitkeep
